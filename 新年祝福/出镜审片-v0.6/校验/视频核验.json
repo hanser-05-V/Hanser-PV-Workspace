@@ -1,0 +1,179 @@
+{
+  "lines": 22,
+  "offscreen": 25,
+  "syllables": 197,
+  "scenes": [
+    "01",
+    "06",
+    "11",
+    "14",
+    "18",
+    "22"
+  ],
+  "ranges": {
+    "11": [
+      876,
+      998
+    ],
+    "14": [
+      998,
+      1065
+    ],
+    "18": [
+      1065,
+      1228
+    ],
+    "22": [
+      1228,
+      1676
+    ],
+    "01": [
+      0,
+      453
+    ],
+    "06": [
+      453,
+      876
+    ]
+  },
+  "contactFrames": [
+    10,
+    83,
+    104,
+    120,
+    134,
+    166,
+    176,
+    190,
+    200,
+    208,
+    216,
+    224,
+    234,
+    271,
+    320,
+    448,
+    502,
+    558,
+    563,
+    602,
+    644,
+    739,
+    803,
+    923,
+    978,
+    1059,
+    1120,
+    1223,
+    1285,
+    1330,
+    1421,
+    1492,
+    1524,
+    1535,
+    1549,
+    1590,
+    1645,
+    1656,
+    1667,
+    1675
+  ],
+  "media": [
+    {
+      "file": "Hanser-出镜审片.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "duration": "69.833008",
+      "nb_frames": "1676",
+      "nb_read_frames": "1676"
+    },
+    {
+      "file": "Hanser-出镜净版.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "duration": "69.833008",
+      "nb_frames": "1676",
+      "nb_read_frames": "1676"
+    },
+    {
+      "file": "分段净版/01-开场问候.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "duration": "18.875000",
+      "nb_frames": "453",
+      "nb_read_frames": "453"
+    },
+    {
+      "file": "分段净版/06-关心近况.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "duration": "17.625000",
+      "nb_frames": "423",
+      "nb_read_frames": "423"
+    },
+    {
+      "file": "分段净版/11-别太焦虑.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "duration": "5.083333",
+      "nb_frames": "122",
+      "nb_read_frames": "122"
+    },
+    {
+      "file": "分段净版/14-故事总会走向结局.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "duration": "2.791667",
+      "nb_frames": "67",
+      "nb_read_frames": "67"
+    },
+    {
+      "file": "分段净版/18-不要害怕.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "duration": "6.791667",
+      "nb_frames": "163",
+      "nb_read_frames": "163"
+    },
+    {
+      "file": "分段净版/22-新年约定.mp4",
+      "codec_name": "h264",
+      "codec_type": "video",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "24/1",
+      "duration": "18.666667",
+      "nb_frames": "448",
+      "nb_read_frames": "448"
+    }
+  ]
+}
