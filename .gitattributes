@@ -1,0 +1,8 @@
+*.png binary
+*.jpg binary
+*.mp4 binary
+*.wav binary
+*.mp3 binary
+*.mid binary
+*.xlsx binary
+*.srt -text

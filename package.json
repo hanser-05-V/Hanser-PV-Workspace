@@ -1,0 +1,10 @@
+{
+  "name": "hanser-pv-workspace",
+  "private": true,
+  "dependencies": {
+    "@napi-rs/canvas": "0.1.100"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
