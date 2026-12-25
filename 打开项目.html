@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hanser · 企划工作台</title>
+<style>
+:root{color-scheme:dark;--base:#0d151f;--bg:#152331;--text:#f3efea;--accent:#ffdaa0;--muted:#acbdcd;--line:#ffffff20}
+*{box-sizing:border-box}
+body{margin:0;background:var(--base);color:var(--text);font:15px/1.7 "Microsoft YaHei","PingFang SC",sans-serif}
+main{max-width:1230px;margin:auto;padding:16px 4% 54px}
+header,nav,section .title,.links,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{margin:4px 0 20px;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:11px;font:600 19px Georgia,"Microsoft YaHei",serif;letter-spacing:1.5px}
+button,a{color:inherit;font:inherit;cursor:pointer;text-decoration:none}
+button,.primary,.link{display:inline-flex;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:8px;padding:7px 15px;background:#1c3042;transition:background .15s}
+button:hover,.link:hover{background:#2b4358}button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.hero{position:relative;isolation:isolate;overflow:hidden;background:#152032;border-radius:17px;padding:42px 4%;display:flex;align-items:center;min-height:300px;border:1px solid var(--line)}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#101b2e 0%,#101d30 34%,#141d2eb0 44%,transparent 62%),url("新年祝福/出镜审片-v0.6/校验/封面.jpg") right 42%/auto 142% no-repeat}
+h1{font:600 clamp(29px,3.2vw,45px)/1.3 "Songti SC",SimSun,serif;letter-spacing:2px;margin:9px 0}
+small,.tag{color:var(--muted);font-size:13px}.tag{letter-spacing:2px;color:var(--accent)}
+.hero p{color:#d0dbe5;margin:2px 0 24px}
+.primary{background:var(--accent);color:#19202e;font-weight:bold;border:1px solid transparent}
+.primary:hover{background:#ffeacb}
+nav{margin:30px 0 18px;gap:8px}
+nav button{font-size:14px;background:transparent;color:var(--muted);border-color:transparent;padding:6px 12px}
+nav button[aria-pressed=true]{background:#2a3948;color:var(--accent)}
+nav b{font-size:19px;margin-right:auto}
+#cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+section{border:1px solid var(--line);background:var(--bg);border-radius:13px;padding:20px 23px;display:flex;flex-direction:column;gap:10px}
+h2{margin:0;font-size:18px}
+section code{color:var(--accent);font:600 15px Consolas,monospace}
+section p{margin:0;color:#cedae5;line-height:1.72;font-size:14px}
+.title small{margin-left:auto}
+.links{margin-top:auto;gap:8px}
+.links a,footer a{border-bottom:1px solid #90bbd755;color:#b6d6ef;font-size:14px}
+.links a:hover,footer a:hover{color:var(--accent)}
+.links button{margin-left:auto;font-size:13px;padding:4px 9px;color:var(--accent)}
+footer{margin-top:24px;color:var(--muted);font-size:13px}
+dialog{max-width:min(600px,94vw);background:#152332;color:var(--text);border:1px solid var(--line);border-radius:16px;padding:22px}
+dialog::backdrop{background:#070f1dbb}textarea{width:100%;margin:12px 0;padding:14px;resize:vertical;font:inherit;border:1px solid var(--line);border-radius:8px;background:#0d1722}
+@media(max-width:850px){#cards{grid-template-columns:1fr}.hero:before{background-size:auto,auto 110%;background-position:center,85% center}.hero{min-height:253px;padding-block:24px}.hero h1{font-size:28px}.hero p{font-size:13px}}
+@media(max-width:620px){.hero:before{background:linear-gradient(0deg,#0d1829 10%,#0d1829dd 42%,transparent 70%),url("新年祝福/出镜审片-v0.6/校验/封面.jpg") top center/100% auto no-repeat}.hero{padding-top:41vw}.brand{font-size:16px}nav b{width:100%}nav{gap:4px}nav button{padding-inline:6px}section{padding:14px}.links button{margin-left:0}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="brand"><svg width="38" height="38" viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="22" fill="#253f56"/><path d="M30 5a8 8 0 0 0 9 12Q29 16 30 5" fill="#ffdaa0"/><path d="m6 23 10-9 11 9M9 21v9h14v-9M6 34q6-3 13 0t15-1" fill="none" stroke="#ffdaa0" stroke-width="1.7"/></svg>Hanser · 企划工作台</div>
+<button id="all">恢复 10 个工作窗口</button>
+</header>
+<div class="hero"><div><div class="tag">2027 新年祝福　/　v0.6</div>
+<h1>海边小屋</h1><p>6 段出镜 · 22 句台词 · 16 张表情</p>
+<div class="links"><a class="primary" href="新年祝福/出镜审片-v0.6/打开审片.html" target="_blank" style="color:#19202e">打开审片</a><a class="link" href="新年祝福/出镜审片-v0.6/表情总览.jpg" target="_blank">表情总览</a></div></div></div>
+<nav aria-label="项目筛选"><b>工作窗口</b></nav><div id="cards"></div>
+<footer><a href="工作台/恢复窗口.md" target="_blank">换机交接说明</a><a href="reviews/" target="_blank">审核记录</a><span>Git 保存项目文件和分工，浏览器意见请另行导出。</span></footer>
+</main>
+<dialog><h2 id="heading"></h2><p>将下面这段话发给打开了本仓库的 Codex。已有同名对话时请复用。</p>
+<textarea readonly rows="6" aria-label="窗口交接词"></textarea>
+<div class="links"><button id="copy" class="primary">复制交接词</button><button id="close">关闭</button><small role="status"></small></div></dialog>
+<script src="工作台/窗口清单.js"></script>
+<script>
+const $=s=>document.querySelector(s),dialog=$('dialog'),input=$('textarea')
+function show(name,text){
+  $('#heading').textContent=name;input.value=text;$('dialog small').textContent='';dialog.showModal();input.select()
+}
+$('#all').onclick=()=>show('在 Codex 恢复工作窗口','请按《工作台/恢复窗口.md》和《工作台/窗口清单.js》恢复本项目的 10 个 Codex 工作窗口。当前对话作为 N1，复用同项目同名的已有对话，只为缺少的角色创建独立侧栏对话。只做交接，不开始制作，不提交或推送。完成后列出实际恢复结果。')
+$('#copy').onclick=async()=>{
+  let ok=false;input.select()
+  try{await navigator.clipboard.writeText(input.value);ok=true}catch{try{ok=document.execCommand('copy')}catch{}}
+  $('dialog small').textContent=ok?'已复制':'按 Ctrl+C 或 ⌘C 复制'
+}
+$('#close').onclick=()=>dialog.close()
+function add(parent,type,value,cls){
+ const el=document.createElement(type);el.textContent=value;if(cls)el.className=cls;parent.append(el);return el
+}
+function render(group){
+ for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',String(b.textContent===group))
+ const list=$('#cards');list.replaceChildren()
+ for(const item of hanserWindows){
+  if(group!=='全部'&&group!==item.project)continue
+  const s=add(list,'section',''),title=add(s,'div','','title')
+  add(title,'code',item.id);add(title,'h2',item.name);add(title,'small',item.project)
+  add(s,'p',item.state)
+  const links=add(s,'div','','links')
+  for(const [label,url] of Object.entries(item.links)){
+   const a=add(links,'a',label);a.href=url;a.target='_blank';a.rel='noopener'
+  }
+  add(links,'button','交接词').onclick=()=>show(item.title,'你是本项目的 '+item.id+'「'+item.title+'」长期工作窗口。请读取工作台/窗口清单.js 中这个编号的职责、进度及入口，核对相关文件。只简要回复负责事项、从哪个文件接手和待确认内容。等待我下一步安排，不改文件，不创建对话，不提交或外发。')
+ }
+}
+for(const group of ['全部',...new Set(hanserWindows.map(x=>x.project))])add($('nav'),'button',group).onclick=()=>render(group)
+render('全部')
+</script>
+</body>
+</html>
